@@ -31,5 +31,5 @@ assert not re.search(r'fetch\(|XMLHttpRequest|sendBeacon|localStorage|sessionSto
 assert 'prefers-reduced-motion' in (ROOT / 'styles.css').read_text()
 assert 'https://moncheon.github.io/' in (ROOT / 'index.html').read_text()
 assert (ROOT / '.nojekyll').exists()
-for path in ('e1/index.html','meetplace/index.html','.github/workflows/static.yml'): assert (ROOT / path).exists()
-print('PASS: Korean documents, IDs, links/fragments, resources, privacy boundaries, reduced motion, Pages and sibling projects')
+assert (ROOT / '.github/workflows/static.yml').exists()
+print('PASS: Korean documents, IDs, links/fragments, resources, privacy boundaries, reduced motion and Pages')

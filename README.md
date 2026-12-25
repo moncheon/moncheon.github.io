@@ -25,7 +25,7 @@ python3 check_site.py
 브라우저 점검: `manual-qa.md`.
 
 ## 배포
-기존 `.github/workflows/static.yml`이 main/master 변경 시 GitHub Pages에 전체 정적 저장소를 배포합니다. Settings → Pages의 소스는 GitHub Actions를 사용합니다. 루트 `index.html`, `.nojekyll`을 유지합니다. `meetplace/`, `e1/`은 별도 기존 프로젝트이며 수정하지 않습니다.
+기존 `.github/workflows/static.yml`이 main/master 변경 시 GitHub Pages에 전체 정적 저장소를 배포합니다. Settings → Pages의 소스는 GitHub Actions를 사용합니다. 루트 `index.html`, `.nojekyll`을 유지합니다.
 
 올바른 Pages 주소는 **https://moncheon.github.io/** 입니다. 404 발생 시 주소와 Actions 배포 결과를 확인합니다.
 

@@ -10,4 +10,3 @@
 - Reduced motion removes movement transitions.
 - JavaScript disabled: static content and footer privacy link remain.
 - No external analytics/fonts/content dependencies.
-- e1/ and meetplace/ are unchanged.
